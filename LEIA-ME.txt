@@ -1,0 +1,9 @@
+PREMIUM SALES 24H — instalação
+1. Checkout e WhatsApp já configurados em config.js. Confira os dados antes de publicar.
+2. Crie um repositório GitHub, envie index.html, admin.html e config.js. Em Settings > Pages, publique a branch principal, pasta raiz. Teste o endereço publicado.
+3. Configure produto, pagamento e entrega na Kiwify. Teste o fluxo conforme os recursos da plataforma.
+4. Para analytics, crie um site no Umami (plano disponível ou instalação própria). Copie URL do script e website ID para config.js, e a URL do painel autenticado. O site registra checkout_intent, checkout_click, whatsapp_click, faq_use e idea_generated. Configure privacidade e aviso adequado antes de ativar analytics.
+5. O painel local não contém dados privados nem credenciais; apenas links aos painéis autenticados. Não é um painel consolidado. Vendas são consultadas na Kiwify. Atribuição individual e webhooks exigem backend seguro, não incluído.
+6. WhatsApp usa wa.me oficial. Configure saudação, ausência e respostas rápidas no WhatsApp Business. O cliente precisa enviar a mensagem. Para campanhas automáticas de recuperação, é necessário consentimento registrado, API oficial, backend e modelos aprovados quando aplicável. Não há disparo automático nesta versão. Respeite cancelamentos e LGPD.
+7. O gerador funciona por modelos de texto locais, sem IA externa. O roteiro muda conforme o dia da semana. Publicação é manual. Substitua exemplos por amostras reais do produto quando disponíveis.
+8. Hospedagem estática pode ser gratuita conforme limites do provedor; Kiwify, analytics e WhatsApp API podem ter taxas. Nunca coloque tokens secretos no config.js.
